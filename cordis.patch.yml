@@ -1,0 +1,11 @@
+# dsh-balance-badge — 安装示例
+#
+# 把这一个 insert 块合并进你的 profile 补丁文件：
+#   ~/.dsh/profiles/web/cordis.patch.yml
+#
+# 改完等 2~3 秒（补丁热更新自动生效），刷新浏览器页面即可。
+# 修改 balance-plugin.mjs 后，把 ?v=1 的数字递增（?v=2、?v=3 ...）强制热重载新代码。
+
+- insert:
+    - id: api-balance
+      name: ./balance-plugin.mjs?v=1
